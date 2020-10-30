@@ -1,12 +1,15 @@
+## Week 43
+
 ### Maandag:
 De debrief van de opdracht gekregen. Daarnaast opzoek gegaan naar interessante datasets die ik misschien wil behandelen.  
-Interessante datasets: NPR Regelingen Amsterdam Open data parkeren: tarief berekening: https://opendata.rdw.nl/resource/nfzq-8g7y.json
-FarcalculationDesc. Open Data Parkeren: SPECIFICATIES PARKEERGEBIED: https://opendata.rdw.nl/resource/b3us-f26s.json
-Chargingpointcapacity Open Data RDW: Gekentekende_voertuigen_brandstof
-Brandstof omschrijving => https://opendata.rdw.nl/Parkeren/View/5c7g-8fuh
-Open data van Amsterdam over de parkeerplekken in Amsterdam => https://api.data.amsterdam.nl/v1/parkeervakken/parkeervakken/?format=api
-https://incharge.vattenfall.nl/openbare-laadpalen/laadpaal-amsterdam/
-https://www.google.com/maps/d/u/0/viewer?mid=1cS6IkO19dtyJn6L-If8BRr-P990&ll=52.366648519056604%2C4.92317796480477&z=12
+Interessante datasets: 
+* NPR Regelingen Amsterdam Open data parkeren: tarief berekening: https://opendata.rdw.nl/resource/nfzq-8g7y.json
+* FarcalculationDesc. Open Data Parkeren: SPECIFICATIES PARKEERGEBIED: https://opendata.rdw.nl/resource/b3us-f26s.json
+* Chargingpointcapacity Open Data RDW: Gekentekende_voertuigen_brandstof
+* Brandstof omschrijving => https://opendata.rdw.nl/Parkeren/View/5c7g-8fuh
+* Open data van Amsterdam over de parkeerplekken in Amsterdam => https://api.data.amsterdam.nl/v1/parkeervakken/parkeervakken/?format=api
+* https://incharge.vattenfall.nl/openbare-laadpalen/laadpaal-amsterdam/
+* https://www.google.com/maps/d/u/0/viewer?mid=1cS6IkO19dtyJn6L-If8BRr-P990&ll=52.366648519056604%2C4.92317796480477&z=12
 
 ### Dinsdag:
 Vandaag heb ik alle online lessen mee gevolgd. Dit waren vooral recaps van blok tech met informatie over de basics. Ook ben ik begonnen met 'freecodecamp'. Ik ben begonnen met het 'Data structures'. Hierbij ga je vooral strings manipuleren. Zie notes: 
@@ -23,6 +26,7 @@ Donderdag heb ik mijn laatste doordeweekse werkdag gehad waardoor ik niet veel t
 Vandaag ben ik verder gegaan met 'Data Structures' en heb ik meerdere bronnen opgezocht datasets opgezocht die voor mij van belang zijn.
  
 ## Week 44
+
 ### Maandag
 Vandaag nogmaals geprobeerd data op te schonen van de survey. Daarnaast heb ik veel filmpjes gekeken op YouTube hoe je data kan opschonen. Waar ik op dit moment niet uitkom is hoe ik een value in een array kan veranderen. Ik snap alle manieren die je kan gebruiken wel zoals .splice(), .map() etc en wat je er allemaal mee kan doen zoals .toUpperCase() etc. alleen kom ik er niet uit hoe in in die array kom. 
 Daarom heb ik een kijkje genomen in de repo’s van klasgenoten. Dit heb ik ook erbij vermeld. 
