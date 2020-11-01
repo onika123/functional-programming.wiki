@@ -47,6 +47,9 @@ function dataOpschonenKoffieThee() {
 
 };
 
+//functie uitvoeren
+dataOpschonenKoffieThee()
+
 ```
 Uitkomst in de console:
 ```
