@@ -121,7 +121,22 @@ Opdracht: Add the style() method to the code in the editor to set the height pro
 
 ```
 
+***
 
+Scalable Vector Graphics
+
+When you place a shape into the `svg` area, you can specify where it goes with `x` and `y` coordinates. The origin point of (0, 0) is in the upper-left corner.  Positive values for x push the shape to the right, and positive values for y push the shape down from the origin point.
+
+The attr() method in D3 accepts a callback function to dynamically set that attribute. The callback function takes two arguments, one for the data point itself (usually d) and one for the index of the data point in the array. The second argument for the index is optional. Here's the format:
+```
+selection.attr("property", (d, i) => {
+  /* 
+  * d is the data point value
+  * i is the index of the data point in the array
+  */
+})
+
+```
 
 
 
