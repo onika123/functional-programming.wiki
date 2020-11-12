@@ -1,1 +1,1 @@
-xx
+Welkom bij de Functional Programming Wiki
