@@ -1,5 +1,5 @@
 # Hoe ben ik begonnen?
-- Free code camp: Javascript algorithms and Data Structures
+Omdat ik nog niet veel ervaring heb met FP ben ik eerst begonnen met de cursus van "Free code camp: Javascript algorithms and Data Structures" zie noties hiervan hier. Dit heeft mij redelijk geholpen om het een en ander te begrijpen. 
 
 ## Oefenen met eigen Array's
 ```
@@ -19,6 +19,7 @@ volledigeNaam => ["Ik ben", "Onika", "Schroder", "23 jaar oud"]
 ```
 
 ## Survey ID Studenten opschonen
+Om te oefenen hebben we toegang gekregen tot de antwoorden van de survey van de Information Design 
 Ik ben begonnen met de oogkleur opschonen, hiervoor heb ik een functie gemaakt waarbij ik elementen in heb staan die ik wil veranderen:
 
 ```
@@ -40,7 +41,7 @@ dataOpschonenOogkleur()
 console.log(oogKleurData)
 ```
 Nu ga ik loggen hoeveel mensen koffie, thee, beide of geen van beide drinken.
-Dit is opzich een redelijke simpele functie maar ik wou even kijken hoe de filter functie werkte en dit loggen. 
+Dit is op zich een redelijke simpele functie maar ik wou even kijken hoe de filter functie werkte en dit loggen. 
 
 ```
 function dataOpschonenKoffieThee() {
